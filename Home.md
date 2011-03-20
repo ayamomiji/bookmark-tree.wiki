@@ -1,3 +1,3 @@
 Welcome to the bookmark-tree wiki!
 
-* [[FAQ]]
+* [[FAQ]] ([[常見問題 | FAQ-zh]])
