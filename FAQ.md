@@ -1,5 +1,15 @@
 # FAQ
 
+## How to display full bookmark name
+
+Try this custom style:
+
+    .title { height: auto; }
+    .favicon {
+      float: left;
+      padding-right: 5px;
+    }
+
 ## Add more space between items
 
 Use custom style to do this, add this line:
