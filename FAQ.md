@@ -1,5 +1,13 @@
 # FAQ
 
+## Add more space between items
+
+Use custom style to do this, add this line:
+
+    .title { padding: 1px 0; }
+
+more px will give you more spaces.
+
 ## You can't edit the FONT now!! WHY?????
 
 Use custom style to do this, add these lines:
